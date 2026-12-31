@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
-  <title id="t">nenneyu — Frontend → Node.js CLI + SDK</title>
+  <title id="t">nenneyu — Node.js CLI + SDK · Developer Tooling</title>
   <desc id="d">Dark theme banner for nenneyu's GitHub profile</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -48,7 +48,7 @@
     <text x="94" y="104" font-size="21" fill="#7DD3FC" letter-spacing="0.4">~/nenneyu</text>
   </g>
   <text class="sans" x="66" y="184" font-size="96" font-weight="800" fill="url(#nameGrad)" letter-spacing="-1.5">nenneyu</text>
-  <text class="sans" x="72" y="238" font-size="30" font-weight="500" fill="#C7D7EE">Frontend → Node.js CLI + SDK</text>
+  <text class="sans" x="72" y="238" font-size="30" font-weight="500" fill="#C7D7EE">Node.js CLI + SDK · Developer Tooling</text>
 
   <g>
     <rect x="736" y="50" width="410" height="200" rx="18" fill="#0B1426" fill-opacity="0.78" stroke="#9FB3D1" stroke-opacity="0.26"/>
