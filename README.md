@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1D4ED8%2C100:06B6D4&amp;height=200&amp;section=header&amp;text=nenneyu&amp;fontSize=52&amp;fontColor=ffffff&amp;animation=fadeIn&amp;desc=Frontend%20%E2%86%92%20Node.js%20CLI%20%2B%20SDK&amp;descSize=18&amp;descAlignY=68" />
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1D4ED8%2C100:06B6D4&amp;height=200&amp;section=header&amp;text=nenneyu&amp;fontSize=52&amp;fontColor=0F172A&amp;animation=fadeIn&amp;desc=Frontend%20%E2%86%92%20Node.js%20CLI%20%2B%20SDK&amp;descSize=18&amp;descAlignY=68" alt="nenneyu" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+    <img width="100%" src="assets/banner-light.svg" alt="nenneyu — Frontend → Node.js CLI + SDK" />
   </picture>
 </div>
 
@@ -52,7 +52,3 @@ These days I'm building developer tooling at **Tencent CloudBase**: the CLI, the
     </td>
   </tr>
 </table>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,100:06B6D4&height=120&section=footer" alt="footer" />
-</div>
