@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+  <title id="t">nenneyu — Frontend → Node.js CLI + SDK</title>
+  <desc id="d">Light theme banner for nenneyu's GitHub profile</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7FAFF"/>
+      <stop offset="0.55" stop-color="#EDF5FF"/>
+      <stop offset="1" stop-color="#DDEBFF"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60A5FA" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#93C5FD" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#7DD3FC" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#0F172A" stroke-opacity="0.05"/>
+    </pattern>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="85"/>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#1D4ED8" flood-opacity="0.14"/>
+    </filter>
+    <clipPath id="round">
+      <rect x="0" y="0" width="1200" height="300" rx="28"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+      .cursor { animation: blink 1.15s steps(1) infinite; }
+      @keyframes blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <circle cx="1010" cy="10" r="250" fill="#60A5FA" opacity="0.30" filter="url(#blur)"/>
+    <circle cx="1190" cy="300" r="220" fill="#A78BFA" opacity="0.24" filter="url(#blur)"/>
+    <circle cx="330" cy="330" r="210" fill="#22D3EE" opacity="0.22" filter="url(#blur)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="27.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+
+  <g class="mono">
+    <path d="M70 86 l9 10 l-9 10" fill="none" stroke="#0284C7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="94" y="104" font-size="21" fill="#0369A1" letter-spacing="0.4">~/nenneyu</text>
+  </g>
+  <text class="sans" x="66" y="184" font-size="96" font-weight="800" fill="url(#nameGrad)" letter-spacing="-1.5">nenneyu</text>
+  <text class="sans" x="72" y="238" font-size="30" font-weight="500" fill="#334155">Frontend → Node.js CLI + SDK</text>
+
+  <g filter="url(#shadow)">
+    <rect x="736" y="50" width="410" height="200" rx="18" fill="#FFFFFF" fill-opacity="0.86" stroke="#BFDBFE" stroke-width="1.5"/>
+  </g>
+  <circle cx="764" cy="76" r="5.5" fill="#F87171"/>
+  <circle cx="784" cy="76" r="5.5" fill="#FBBF24"/>
+  <circle cx="804" cy="76" r="5.5" fill="#34D399"/>
+  <text class="mono" x="941" y="81" font-size="14" fill="#94A3B8" text-anchor="middle">zsh</text>
+  <line x1="756" y1="96" x2="1126" y2="96" stroke="#94A3B8" stroke-opacity="0.35"/>
+  <g class="mono" font-size="18">
+    <text x="764" y="132"><tspan fill="#0284C7">$ </tspan><tspan fill="#0F172A">whoami</tspan></text>
+    <text x="764" y="162" fill="#64748B">nenneyu</text>
+    <text x="764" y="196"><tspan fill="#0284C7">$ </tspan><tspan fill="#0F172A">tcb deploy</tspan></text>
+    <rect class="cursor" x="897" y="181" width="10" height="19" rx="2" fill="#0284C7"/>
+    <path d="M765 221 l5.5 5.5 l10 -11" fill="none" stroke="#059669" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="789" y="230" fill="#64748B">deployed in 12s</text>
+  </g>
+</svg>
